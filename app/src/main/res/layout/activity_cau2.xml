@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF">
+
+    <!-- Tiêu đề màu xanh -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0072BA"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="CẬP NHẬT THÔNG TIN CÁ NHÂN"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Phần thân chứa 3 cột: Label, EditText và Hình ảnh -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="15dp"
+        android:gravity="center_vertical">
+
+        <!-- Cột 1: Các nhãn văn bản (Label) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="50dp" android:text="CMND:" android:gravity="center_vertical" android:textStyle="bold" android:textColor="#000000" />
+            <TextView android:layout_width="wrap_content" android:layout_height="50dp" android:text="Số điện thoại:" android:gravity="center_vertical" android:textStyle="bold" android:textColor="#000000" />
+            <TextView android:layout_width="wrap_content" android:layout_height="50dp" android:text="Địa chỉ:" android:gravity="center_vertical" android:textStyle="bold" android:textColor="#000000" />
+        </LinearLayout>
+
+        <!-- Cột 2: Các ô nhập liệu (EditText) -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="15dp"
+            android:orientation="vertical">
+            <EditText android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="5dp" android:background="@android:drawable/editbox_background" />
+            <EditText android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="10dp" android:background="@android:drawable/editbox_background" />
+            <EditText android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="10dp" android:background="@android:drawable/editbox_background" />
+        </LinearLayout>
+
+        <!-- Cột 3: Hình ảnh chân dung -->
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="140dp"
+            android:layout_height="160dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/profile_img"
+            android:padding="2dp"
+            android:background="#D32F2F" /> <!-- Màu viền đỏ bao quanh ảnh -->
+
+    </LinearLayout>
+
+    <!-- Hàng nút bấm phía dưới -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="5dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cập nhật"
+            android:backgroundTint="#0072BA"
+            android:layout_marginRight="20dp" />
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Làm lại"
+            android:backgroundTint="#0072BA" />
+    </LinearLayout>
+
+</LinearLayout>
